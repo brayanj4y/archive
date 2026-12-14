@@ -1,8 +1,8 @@
 # archive
 
-this repository contains my older projects and previous portfolio versions.
+older projects and past versions of my portfolio, all in one place.
 
-these repositories have been consolidated into a single monorepo to preserve their source code and git history.
+i moved them here to keep the code and git history together.
 
 ## portfolios
 
@@ -19,7 +19,7 @@ these repositories have been consolidated into a single monorepo to preserve the
 | zenotes                                   | note-taking application.                                |
 | whispr                                    | anonymous messages.                                     |
 | campusly                                  | campus-focused platform for students.                   |
-| nana-folio                                | mom personal portfolio website.                         |
+| nana-folio                                | personal portfolio site for my mom.                         |
 | code-assist                               | my first try at ai-assisted coding tools.               |
 | exam-generator                            | ai-powered exam generation tool.                        |
 | gitlease                                  | git-based release note generator.                       |
